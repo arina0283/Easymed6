@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+pandas
+pillow
+easyocr
+opencv-python-headless
+requests
+beautifulsoup4
+playwright

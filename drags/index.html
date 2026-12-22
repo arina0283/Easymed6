@@ -1,0 +1,301 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EasyMed — поиск лекарств</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+</head>
+
+<body>
+
+<header class="header">
+    <a href="#" class="logo">
+        <span class="logo-icon">✚</span>
+        EasyMed
+    </a>
+
+    <nav class="navigation">
+        <a href="#search">Поиск</a>
+        <a href="#features">Возможности</a>
+        <a href="#pharmacies">Аптеки</a>
+        <a href="#about">О сервисе</a>
+    </nav>
+
+    <button class="location-btn" id="locationBtn">
+        📍 Алматы
+    </button>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="hero-text">
+            <span class="subtitle">УМНЫЙ ПОИСК ЛЕКАРСТВ</span>
+
+            <h1>
+                Найдите нужное
+                <span>лекарство</span>
+                проще
+            </h1>
+
+            <p>
+                Поиск препаратов и аналогов,
+                сравнение цен и поиск ближайших аптек.
+            </p>
+
+            <a href="#search" class="main-btn">
+                Найти лекарство →
+            </a>
+        </div>
+
+        <div class="hero-card">
+            <div class="medical-icon">✚</div>
+            <h3>Ваш поиск — проще</h3>
+            <p>Лекарства, аналоги и аптеки в одном месте.</p>
+        </div>
+    </section>
+
+    <!-- ПОИСК -->
+
+    <section class="search-section" id="search">
+
+        <div class="section-heading">
+            <span class="subtitle">ПОИСК ПРЕПАРАТОВ</span>
+            <h2>Что вы ищете?</h2>
+            <p>Выберите удобный способ поиска</p>
+        </div>
+
+        <div class="search-card">
+
+            <div class="tabs">
+                <button class="tab active" data-mode="medicine">
+                    📦 Фото лекарства
+                </button>
+
+                <button class="tab" data-mode="prescription">
+                    📄 Фото рецепта
+                </button>
+
+                <button class="tab" data-mode="name">
+                    🔎 По названию
+                </button>
+            </div>
+
+            <div class="upload-area" id="uploadArea">
+                <div class="upload-icon">↑</div>
+
+                <h3 id="uploadTitle">
+                    Загрузите фотографию лекарства
+                </h3>
+
+                <p id="uploadDescription">
+                    Сфотографируйте упаковку так,
+                    чтобы название было хорошо видно.
+                </p>
+
+                <label for="fileInput" class="upload-btn">
+                    Выбрать файл
+                </label>
+
+                <input
+                    type="file"
+                    id="fileInput"
+                    accept="image/jpeg,image/png,image/webp"
+                    hidden
+                >
+
+                <p class="file-hint">JPG, PNG или WEBP</p>
+                <div id="previewContainer"></div>
+            </div>
+
+            <div class="name-search" id="nameSearch">
+                <label for="medicineName">Название препарата</label>
+
+                <input
+                    type="text"
+                    id="medicineName"
+                    placeholder="Например, Цитрамон"
+                >
+            </div>
+
+            <div class="search-options">
+                <div>
+                    <label for="city">Город</label>
+                    <select id="city">
+                        <option value="Алматы">Алматы</option>
+                        <option value="Астана">Астана</option>
+                        <option value="Шымкент">Шымкент</option>
+                        <option value="Караганда">Караганда</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="price">Цена до (₸)</label>
+                    <input
+                        type="number"
+                        id="price"
+                        placeholder="Без ограничения"
+                        min="0"
+                    >
+                </div>
+            </div>
+
+            <button class="search-btn" id="searchBtn">
+                Найти препарат →
+            </button>
+
+            <p class="message" id="message" aria-live="polite"></p>
+
+            <!-- РЕЗУЛЬТАТЫ ПОИСКА -->
+            <div id="medicineResults" class="medicine-results"></div>
+
+        </div>
+    </section>
+
+    <!-- ВОЗМОЖНОСТИ -->
+
+    <section class="features" id="features">
+        <div class="section-heading">
+            <span class="subtitle">ВОЗМОЖНОСТИ</span>
+            <h2>Всё необходимое в одном месте</h2>
+        </div>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">📦</div>
+                <h3>Поиск по фото</h3>
+                <p>Загрузите упаковку лекарства для распознавания.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📄</div>
+                <h3>Рецепт</h3>
+                <p>Распознавание текста с фотографии рецепта.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🔄</div>
+                <h3>Аналоги</h3>
+                <p>Поиск препаратов с тем же действующим веществом.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📍</div>
+                <h3>Ближайшие аптеки</h3>
+                <p>Поиск аптек на карте.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- АПТЕКИ -->
+
+    <section class="pharmacy-section" id="pharmacies">
+
+        <div class="section-heading">
+            <span class="subtitle">PHARMACY NEAR YOU</span>
+            <h2>Аптеки рядом с вами</h2>
+            <p>Найдите ближайшие аптеки на карте.</p>
+        </div>
+
+        <div class="pharmacy-search-panel">
+
+            <div class="pharmacy-search-top">
+                <div class="pharmacy-search-input">
+                    <span>🔎</span>
+                    <input
+                        type="text"
+                        id="pharmacyMedicine"
+                        placeholder="Название лекарства..."
+                    >
+                </div>
+
+                <button id="findPharmaciesBtn" type="button">
+                    Найти аптеки
+                </button>
+            </div>
+
+            <div class="pharmacy-controls">
+                <button id="locateMeBtn" type="button">
+                    📍 Определить моё местоположение
+                </button>
+
+                <label>
+                    Радиус поиска:
+                    <select id="pharmacyRadius">
+                        <option value="1000">1 км</option>
+                        <option value="3000" selected>3 км</option>
+                        <option value="5000">5 км</option>
+                        <option value="10000">10 км</option>
+                    </select>
+                </label>
+            </div>
+
+            <p id="pharmacyStatus" aria-live="polite">
+                Разрешите доступ к местоположению,
+                чтобы найти аптеки.
+            </p>
+
+            <div class="pharmacy-layout">
+
+                <div class="pharmacy-results">
+                    <div class="results-heading">
+                        <h3>Найденные аптеки</h3>
+                        <span id="pharmacyCount">0</span>
+                    </div>
+
+                    <div id="pharmacyList">
+                        <div class="empty-pharmacies">
+                            <span>📍</span>
+                            <p>
+                                Здесь появятся аптеки
+                                после определения местоположения.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pharmacy-map-wrapper">
+                    <div id="pharmacyMap"></div>
+                </div>
+
+            </div>
+
+            <p class="map-disclaimer">
+                Карта использует данные OpenStreetMap.
+                Наличие препаратов и цены пока не подключены
+                к аптечным каталогам.
+            </p>
+        </div>
+    </section>
+
+    <!-- О СЕРВИСЕ -->
+
+    <section class="about" id="about">
+        <h2>MedFinder</h2>
+        <p>
+            Сервис для удобного поиска лекарств.
+            Помогаем находить информацию о препаратах
+            и аптеках, но не заменяем консультацию
+            врача или фармацевта.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 MedFinder</p>
+    <p>Информационный сервис поиска лекарств</p>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

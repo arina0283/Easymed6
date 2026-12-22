@@ -1,0 +1,658 @@
+[
+  {
+    "text": "Аптеки на карте",
+    "href": "https://www.aptekasosklada.kz/pharmacies"
+  },
+  {
+    "text": "Помощь",
+    "href": "https://www.aptekasosklada.kz/help"
+  },
+  {
+    "text": "DARIHANA\nАПТЕКА\nСО СКЛАДА",
+    "href": "https://www.aptekasosklada.kz/"
+  },
+  {
+    "text": "По фото",
+    "href": "https://www.aptekasosklada.kz/scan"
+  },
+  {
+    "text": "Избранное",
+    "href": "https://www.aptekasosklada.kz/favorites"
+  },
+  {
+    "text": "Кабинет",
+    "href": "https://www.aptekasosklada.kz/account"
+  },
+  {
+    "text": "По фото",
+    "href": "https://www.aptekasosklada.kz/scan"
+  },
+  {
+    "text": "Акции",
+    "href": "https://www.aptekasosklada.kz/promotions"
+  },
+  {
+    "text": "Японские товары",
+    "href": "https://www.aptekasosklada.kz/yaponskie-tovary"
+  },
+  {
+    "text": "Лекарства",
+    "href": "https://www.aptekasosklada.kz/catalog/lekarstva"
+  },
+  {
+    "text": "Витамины и БАД",
+    "href": "https://www.aptekasosklada.kz/catalog/vitaminy-i-bad"
+  },
+  {
+    "text": "Мама и малыш",
+    "href": "https://www.aptekasosklada.kz/catalog/mama-i-malysh"
+  },
+  {
+    "text": "Косметика",
+    "href": "https://www.aptekasosklada.kz/catalog/kosmetika"
+  },
+  {
+    "text": "Гигиена",
+    "href": "https://www.aptekasosklada.kz/catalog/gigiena"
+  },
+  {
+    "text": "Медицинские изделия",
+    "href": "https://www.aptekasosklada.kz/catalog/meditsinskie-izdeliya"
+  },
+  {
+    "text": "Медтехника",
+    "href": "https://www.aptekasosklada.kz/catalog/medtekhnika"
+  },
+  {
+    "text": "Смотреть все",
+    "href": "https://www.aptekasosklada.kz/catalog"
+  },
+  {
+    "text": "Главная",
+    "href": "https://www.aptekasosklada.kz/"
+  },
+  {
+    "text": "Каталог",
+    "href": "https://www.aptekasosklada.kz/catalog"
+  },
+  {
+    "text": "Лекарства6 342 товара",
+    "href": "https://www.aptekasosklada.kz/catalog/lekarstva"
+  },
+  {
+    "text": "Витамины и БАД1 210 товаров",
+    "href": "https://www.aptekasosklada.kz/catalog/vitaminy-i-bad"
+  },
+  {
+    "text": "Мама и малыш2 122 товара",
+    "href": "https://www.aptekasosklada.kz/catalog/mama-i-malysh"
+  },
+  {
+    "text": "Косметика1 748 товаров",
+    "href": "https://www.aptekasosklada.kz/catalog/kosmetika"
+  },
+  {
+    "text": "Гигиена1 172 товара",
+    "href": "https://www.aptekasosklada.kz/catalog/gigiena"
+  },
+  {
+    "text": "Медицинские изделия859 товаров",
+    "href": "https://www.aptekasosklada.kz/catalog/meditsinskie-izdeliya"
+  },
+  {
+    "text": "Медтехника302 товара",
+    "href": "https://www.aptekasosklada.kz/catalog/medtekhnika"
+  },
+  {
+    "text": "Ортопедия539 товаров",
+    "href": "https://www.aptekasosklada.kz/catalog/ortopediya"
+  },
+  {
+    "text": "Зрение25 товаров",
+    "href": "https://www.aptekasosklada.kz/catalog/zrenie"
+  },
+  {
+    "text": "Здоровое питание405 товаров",
+    "href": "https://www.aptekasosklada.kz/catalog/zdorovoe-pitanie"
+  },
+  {
+    "text": "Планирование семьи207 товаров",
+    "href": "https://www.aptekasosklada.kz/catalog/planirovanie-semi"
+  },
+  {
+    "text": "Товары для дома89 товаров",
+    "href": "https://www.aptekasosklada.kz/catalog/tovary-dlya-doma"
+  },
+  {
+    "text": "Все товары",
+    "href": "https://www.aptekasosklada.kz/catalog"
+  },
+  {
+    "text": "Лекарства",
+    "href": "https://www.aptekasosklada.kz/catalog/lekarstva"
+  },
+  {
+    "text": "Витамины и БАД",
+    "href": "https://www.aptekasosklada.kz/catalog/vitaminy-i-bad"
+  },
+  {
+    "text": "Мама и малыш",
+    "href": "https://www.aptekasosklada.kz/catalog/mama-i-malysh"
+  },
+  {
+    "text": "Косметика",
+    "href": "https://www.aptekasosklada.kz/catalog/kosmetika"
+  },
+  {
+    "text": "Гигиена",
+    "href": "https://www.aptekasosklada.kz/catalog/gigiena"
+  },
+  {
+    "text": "Медицинские изделия",
+    "href": "https://www.aptekasosklada.kz/catalog/meditsinskie-izdeliya"
+  },
+  {
+    "text": "Медтехника",
+    "href": "https://www.aptekasosklada.kz/catalog/medtekhnika"
+  },
+  {
+    "text": "Ортопедия",
+    "href": "https://www.aptekasosklada.kz/catalog/ortopediya"
+  },
+  {
+    "text": "Зрение",
+    "href": "https://www.aptekasosklada.kz/catalog/zrenie"
+  },
+  {
+    "text": "Здоровое питание",
+    "href": "https://www.aptekasosklada.kz/catalog/zdorovoe-pitanie"
+  },
+  {
+    "text": "Планирование семьи",
+    "href": "https://www.aptekasosklada.kz/catalog/planirovanie-semi"
+  },
+  {
+    "text": "Товары для дома",
+    "href": "https://www.aptekasosklada.kz/catalog/tovary-dlya-doma"
+  },
+  {
+    "text": "Все товары",
+    "href": "https://www.aptekasosklada.kz/catalog"
+  },
+  {
+    "text": "Лекарства",
+    "href": "https://www.aptekasosklada.kz/catalog/lekarstva"
+  },
+  {
+    "text": "Витамины и БАД",
+    "href": "https://www.aptekasosklada.kz/catalog/vitaminy-i-bad"
+  },
+  {
+    "text": "Мама и малыш",
+    "href": "https://www.aptekasosklada.kz/catalog/mama-i-malysh"
+  },
+  {
+    "text": "Косметика",
+    "href": "https://www.aptekasosklada.kz/catalog/kosmetika"
+  },
+  {
+    "text": "Гигиена",
+    "href": "https://www.aptekasosklada.kz/catalog/gigiena"
+  },
+  {
+    "text": "Медицинские изделия",
+    "href": "https://www.aptekasosklada.kz/catalog/meditsinskie-izdeliya"
+  },
+  {
+    "text": "Медтехника",
+    "href": "https://www.aptekasosklada.kz/catalog/medtekhnika"
+  },
+  {
+    "text": "Ортопедия",
+    "href": "https://www.aptekasosklada.kz/catalog/ortopediya"
+  },
+  {
+    "text": "Зрение",
+    "href": "https://www.aptekasosklada.kz/catalog/zrenie"
+  },
+  {
+    "text": "Здоровое питание",
+    "href": "https://www.aptekasosklada.kz/catalog/zdorovoe-pitanie"
+  },
+  {
+    "text": "Планирование семьи",
+    "href": "https://www.aptekasosklada.kz/catalog/planirovanie-semi"
+  },
+  {
+    "text": "Товары для дома",
+    "href": "https://www.aptekasosklada.kz/catalog/tovary-dlya-doma"
+  },
+  {
+    "text": "",
+    "href": "https://www.aptekasosklada.kz/product/teraflyu-ot-grippa-i-prostudy-limon-poroshok-paket-10--d-OTBkM2YzODktZTI1OC00ZmQ3LTlhNjUtMjUzMzg1ZGVkYTZi"
+  },
+  {
+    "text": "Терафлю от гриппа и простуды лимон порошок пакет № 10",
+    "href": "https://www.aptekasosklada.kz/product/teraflyu-ot-grippa-i-prostudy-limon-poroshok-paket-10--d-OTBkM2YzODktZTI1OC00ZmQ3LTlhNjUtMjUzMzg1ZGVkYTZi"
+  },
+  {
+    "text": "",
+    "href": "https://www.aptekasosklada.kz/product/paratsetamol-500-mg-10--d-M2MyMGVlYmUtM2VlMS00ZDllLWJkMzQtMGJhMmFmZDg1Mjg2"
+  },
+  {
+    "text": "Парацетамол 500 мг № 10",
+    "href": "https://www.aptekasosklada.kz/product/paratsetamol-500-mg-10--d-M2MyMGVlYmUtM2VlMS00ZDllLWJkMzQtMGJhMmFmZDg1Mjg2"
+  },
+  {
+    "text": "",
+    "href": "https://www.aptekasosklada.kz/product/tsitramon-p-tabletki-10--d-ZDg5NDlhNzMtZDRiMS00M2UzLWE3NzctNmJhMTg5NmY2ZTNi"
+  },
+  {
+    "text": "Цитрамон-П таблетки № 10",
+    "href": "https://www.aptekasosklada.kz/product/tsitramon-p-tabletki-10--d-ZDg5NDlhNzMtZDRiMS00M2UzLWE3NzctNmJhMTg5NmY2ZTNi"
+  },
+  {
+    "text": "",
+    "href": "https://www.aptekasosklada.kz/product/atsetilsalitsilovaya-kislota-0-5-10--d-ZTNhNTczOTMtYjBmZS00MGVhLWE4ZTQtNWQ4YzYxMWU2ZTg4"
+  },
+  {
+    "text": "Ацетилсалициловая кислота 0,5 № 10",
+    "href": "https://www.aptekasosklada.kz/product/atsetilsalitsilovaya-kislota-0-5-10--d-ZTNhNTczOTMtYjBmZS00MGVhLWE4ZTQtNWQ4YzYxMWU2ZTg4"
+  },
+  {
+    "text": "",
+    "href": "https://www.aptekasosklada.kz/product/maska-khir-rezink-viomask-3-khsl-50--d-MzFmN2Y1NGItZGRiNy00OGJlLWE5MjMtOTM0NjJlNDJjNjc4"
+  },
+  {
+    "text": "Маска хир/резинк.вiomask 3-хсл № 50",
+    "href": "https://www.aptekasosklada.kz/product/maska-khir-rezink-viomask-3-khsl-50--d-MzFmN2Y1NGItZGRiNy00OGJlLWE5MjMtOTM0NjJlNDJjNjc4"
+  },
+  {
+    "text": "",
+    "href": "https://www.aptekasosklada.kz/product/spirt-etilovyy-90-90-ml-rastvor--d-N2ExMjkwYjQtMjQ3My00NzE4LTk0NzYtODdhZWE4ODFmY2M5"
+  },
+  {
+    "text": "Спирт этиловый 90% 90 мл раствор",
+    "href": "https://www.aptekasosklada.kz/product/spirt-etilovyy-90-90-ml-rastvor--d-N2ExMjkwYjQtMjQ3My00NzE4LTk0NzYtODdhZWE4ODFmY2M5"
+  },
+  {
+    "text": "",
+    "href": "https://www.aptekasosklada.kz/product/taylolfen-khot-20-g-12--d-NDUzY2Q0NDctZWM3MC00ZWRlLWEzYTQtMTc3ZmZkYzkxMWI5"
+  },
+  {
+    "text": "Тайлолфен хот 20 г № 12",
+    "href": "https://www.aptekasosklada.kz/product/taylolfen-khot-20-g-12--d-NDUzY2Q0NDctZWM3MC00ZWRlLWEzYTQtMTc3ZmZkYzkxMWI5"
+  },
+  {
+    "text": "",
+    "href": "https://www.aptekasosklada.kz/product/mukaltin-50-mg-tabletki-30-stripy--d-ZTZlNjljMjAtNGNmZS00MTYwLWJlMmMtZjI2N2EzOGE3OTUw"
+  },
+  {
+    "text": "Мукалтин 50 мг таблетки № 30 стрипы",
+    "href": "https://www.aptekasosklada.kz/product/mukaltin-50-mg-tabletki-30-stripy--d-ZTZlNjljMjAtNGNmZS00MTYwLWJlMmMtZjI2N2EzOGE3OTUw"
+  },
+  {
+    "text": "",
+    "href": "https://www.aptekasosklada.kz/product/furatsilin-20-mg-tabletki-10--d-Y2YzMTllYTMtMDM0Yy00YmQ5LThkN2ItZGI0N2YyMTllNzNh"
+  },
+  {
+    "text": "Фурацилин 20 мг таблетки № 10",
+    "href": "https://www.aptekasosklada.kz/product/furatsilin-20-mg-tabletki-10--d-Y2YzMTllYTMtMDM0Yy00YmQ5LThkN2ItZGI0N2YyMTllNzNh"
+  },
+  {
+    "text": "",
+    "href": "https://www.aptekasosklada.kz/product/nafazolin-tk-0-1-20-ml-nazalnyy-kapli--d-MTQwNTQx"
+  },
+  {
+    "text": "Нафазолин-тк 0,1% 20 мл назальный капли",
+    "href": "https://www.aptekasosklada.kz/product/nafazolin-tk-0-1-20-ml-nazalnyy-kapli--d-MTQwNTQx"
+  },
+  {
+    "text": "",
+    "href": "https://www.aptekasosklada.kz/product/bint-sterilnyy-7-mkh14-sm--d-NTEzYjE1ZmYtZTRhOC00NjQzLWFiM2ItMDBiMzk2MWI4NjZl"
+  },
+  {
+    "text": "Бинт стерильный 7 мх14 см",
+    "href": "https://www.aptekasosklada.kz/product/bint-sterilnyy-7-mkh14-sm--d-NTEzYjE1ZmYtZTRhOC00NjQzLWFiM2ItMDBiMzk2MWI4NjZl"
+  },
+  {
+    "text": "",
+    "href": "https://www.aptekasosklada.kz/product/shprits-2-ml-bioject-budget-s-igloy-23gkh1--d-ODVmYjU2MDEtMjM4NS00NmE2LWFkNGYtODFhOGU2NDI4MzM1"
+  },
+  {
+    "text": "Шприц 2 мл Bioject Budget с иглой 23Gх1",
+    "href": "https://www.aptekasosklada.kz/product/shprits-2-ml-bioject-budget-s-igloy-23gkh1--d-ODVmYjU2MDEtMjM4NS00NmE2LWFkNGYtODFhOGU2NDI4MzM1"
+  },
+  {
+    "text": "",
+    "href": "https://www.aptekasosklada.kz/product/shprits-10-ml-bioject-c-igloy-21g-kh-37-5-mm-3-kh-komp--d-OGE2ZTNmZWUtZGFjZS00MDU5LTk3NGMtMDMyMTY2N2ZhOTg4"
+  },
+  {
+    "text": "Шприц 10 мл Bioject c иглой 21G х 37,5 мм 3-х комп",
+    "href": "https://www.aptekasosklada.kz/product/shprits-10-ml-bioject-c-igloy-21g-kh-37-5-mm-3-kh-komp--d-OGE2ZTNmZWUtZGFjZS00MDU5LTk3NGMtMDMyMTY2N2ZhOTg4"
+  },
+  {
+    "text": "",
+    "href": "https://www.aptekasosklada.kz/product/menovazin-40-ml--d-ZWUxYTMyMjMtMDNkZS00MTc2LTliNDItYmJhZjFhN2U5YjFh"
+  },
+  {
+    "text": "Меновазин 40 мл",
+    "href": "https://www.aptekasosklada.kz/product/menovazin-40-ml--d-ZWUxYTMyMjMtMDNkZS00MTc2LTliNDItYmJhZjFhN2U5YjFh"
+  },
+  {
+    "text": "",
+    "href": "https://www.aptekasosklada.kz/product/test-khgch-d-ran-opred-berem--d-MTMwMDAz"
+  },
+  {
+    "text": "Тест ХГЧ д/ран опред берем",
+    "href": "https://www.aptekasosklada.kz/product/test-khgch-d-ran-opred-berem--d-MTMwMDAz"
+  },
+  {
+    "text": "",
+    "href": "https://www.aptekasosklada.kz/product/sistema-turan-dlya-vnutrivennogo-vlivaniya-infuzionnykh--d-MTEzNDQy"
+  },
+  {
+    "text": "Система Turan для внутривенного вливания инфузионных растворов с иглой 22G",
+    "href": "https://www.aptekasosklada.kz/product/sistema-turan-dlya-vnutrivennogo-vlivaniya-infuzionnykh--d-MTEzNDQy"
+  },
+  {
+    "text": "",
+    "href": "https://www.aptekasosklada.kz/product/solodkovogo-kornya-sirop-farm-100-ml--d-MTM4MzE4"
+  },
+  {
+    "text": "Солодкового корня сироп фарм 100 мл",
+    "href": "https://www.aptekasosklada.kz/product/solodkovogo-kornya-sirop-farm-100-ml--d-MTM4MzE4"
+  },
+  {
+    "text": "",
+    "href": "https://www.aptekasosklada.kz/product/nafazolin-tk-0-1-20-ml-sprey--d-MTE1MTYx"
+  },
+  {
+    "text": "Нафазолин-ТК 0,1% 20 мл спрей",
+    "href": "https://www.aptekasosklada.kz/product/nafazolin-tk-0-1-20-ml-sprey--d-MTE1MTYx"
+  },
+  {
+    "text": "",
+    "href": "https://www.aptekasosklada.kz/product/ugol-aktivirovannyy-250-mg-tabletki-10--d-NWJmNGFmN2UtNjM1YS00MGQ3LWI4MmQtNzViMDNiMTk5NGNh"
+  },
+  {
+    "text": "Уголь активированный 250 мг таблетки № 10",
+    "href": "https://www.aptekasosklada.kz/product/ugol-aktivirovannyy-250-mg-tabletki-10--d-NWJmNGFmN2UtNjM1YS00MGQ3LWI4MmQtNzViMDNiMTk5NGNh"
+  },
+  {
+    "text": "",
+    "href": "https://www.aptekasosklada.kz/product/otrivin-sprey-dozirovannyy-s-mentolom-i-evkalipt-0-1-10-ml--d-NGNiMTg4M2YtOGQ3OS00NDhhLWI2ZGQtODJlMTVmMjk5OWM4"
+  },
+  {
+    "text": "Отривин спрей дозированный с ментолом и эвкалипт 0,1% 10 мл назальный",
+    "href": "https://www.aptekasosklada.kz/product/otrivin-sprey-dozirovannyy-s-mentolom-i-evkalipt-0-1-10-ml--d-NGNiMTg4M2YtOGQ3OS00NDhhLWI2ZGQtODJlMTVmMjk5OWM4"
+  },
+  {
+    "text": "",
+    "href": "https://www.aptekasosklada.kz/product/gripgo-100--d-Y2YyZjQwZGYtNTQxYS00YjJlLWEyZTktMmFjNmQ0MWZhZjUx"
+  },
+  {
+    "text": "Грипго № 100",
+    "href": "https://www.aptekasosklada.kz/product/gripgo-100--d-Y2YyZjQwZGYtNTQxYS00YjJlLWEyZTktMmFjNmQ0MWZhZjUx"
+  },
+  {
+    "text": "2",
+    "href": "https://www.aptekasosklada.kz/catalog?page=2"
+  },
+  {
+    "text": "3",
+    "href": "https://www.aptekasosklada.kz/catalog?page=3"
+  },
+  {
+    "text": "4",
+    "href": "https://www.aptekasosklada.kz/catalog?page=4"
+  },
+  {
+    "text": "716",
+    "href": "https://www.aptekasosklada.kz/catalog?page=716"
+  },
+  {
+    "text": "Вперёд",
+    "href": "https://www.aptekasosklada.kz/catalog?page=2"
+  },
+  {
+    "text": "DARIHANA\nАПТЕКА\nСО СКЛАДА",
+    "href": "https://www.aptekasosklada.kz/"
+  },
+  {
+    "text": "Каталог",
+    "href": "https://www.aptekasosklada.kz/catalog"
+  },
+  {
+    "text": "Лекарства",
+    "href": "https://www.aptekasosklada.kz/catalog/lekarstva"
+  },
+  {
+    "text": "Витамины и БАД",
+    "href": "https://www.aptekasosklada.kz/catalog/vitaminy-i-bad"
+  },
+  {
+    "text": "Мама и малыш",
+    "href": "https://www.aptekasosklada.kz/catalog/mama-i-malysh"
+  },
+  {
+    "text": "Косметика",
+    "href": "https://www.aptekasosklada.kz/catalog/kosmetika"
+  },
+  {
+    "text": "Гигиена",
+    "href": "https://www.aptekasosklada.kz/catalog/gigiena"
+  },
+  {
+    "text": "Медицинские изделия",
+    "href": "https://www.aptekasosklada.kz/catalog/meditsinskie-izdeliya"
+  },
+  {
+    "text": "Медтехника",
+    "href": "https://www.aptekasosklada.kz/catalog/medtekhnika"
+  },
+  {
+    "text": "Ортопедия",
+    "href": "https://www.aptekasosklada.kz/catalog/ortopediya"
+  },
+  {
+    "text": "Зрение",
+    "href": "https://www.aptekasosklada.kz/catalog/zrenie"
+  },
+  {
+    "text": "Здоровое питание",
+    "href": "https://www.aptekasosklada.kz/catalog/zdorovoe-pitanie"
+  },
+  {
+    "text": "Планирование семьи",
+    "href": "https://www.aptekasosklada.kz/catalog/planirovanie-semi"
+  },
+  {
+    "text": "Товары для дома",
+    "href": "https://www.aptekasosklada.kz/catalog/tovary-dlya-doma"
+  },
+  {
+    "text": "Доставка и оплата",
+    "href": "https://www.aptekasosklada.kz/delivery"
+  },
+  {
+    "text": "Оплата картой",
+    "href": "https://www.aptekasosklada.kz/legal/payment"
+  },
+  {
+    "text": "Возврат товара",
+    "href": "https://www.aptekasosklada.kz/legal/returns"
+  },
+  {
+    "text": "Как сделать заказ",
+    "href": "https://www.aptekasosklada.kz/help"
+  },
+  {
+    "text": "Вопросы и ответы",
+    "href": "https://www.aptekasosklada.kz/help"
+  },
+  {
+    "text": "О нас",
+    "href": "https://www.aptekasosklada.kz/about"
+  },
+  {
+    "text": "Бренды",
+    "href": "https://www.aptekasosklada.kz/brands"
+  },
+  {
+    "text": "Лекарства от А до Я",
+    "href": "https://www.aptekasosklada.kz/lekarstvo"
+  },
+  {
+    "text": "Блог",
+    "href": "https://www.aptekasosklada.kz/blog"
+  },
+  {
+    "text": "Аптеки на карте",
+    "href": "https://www.aptekasosklada.kz/pharmacies"
+  },
+  {
+    "text": "Вакансии",
+    "href": "https://www.aptekasosklada.kz/vacancies"
+  },
+  {
+    "text": "Сотрудникам",
+    "href": "https://www.aptekasosklada.kz/employees"
+  },
+  {
+    "text": "Программа лояльности",
+    "href": "https://www.aptekasosklada.kz/loyalty"
+  },
+  {
+    "text": "Арендодателям",
+    "href": "https://www.aptekasosklada.kz/partners/premises"
+  },
+  {
+    "text": "Поставщикам",
+    "href": "https://www.aptekasosklada.kz/partners/suppliers"
+  },
+  {
+    "text": "Алматы",
+    "href": "https://www.aptekasosklada.kz/pharmacies/almaty"
+  },
+  {
+    "text": "Астана",
+    "href": "https://www.aptekasosklada.kz/pharmacies/astana"
+  },
+  {
+    "text": "Павлодар",
+    "href": "https://www.aptekasosklada.kz/pharmacies/pavlodar"
+  },
+  {
+    "text": "Шымкент",
+    "href": "https://www.aptekasosklada.kz/pharmacies/shymkent"
+  },
+  {
+    "text": "Атырау",
+    "href": "https://www.aptekasosklada.kz/pharmacies/atyrau"
+  },
+  {
+    "text": "Караганда",
+    "href": "https://www.aptekasosklada.kz/pharmacies/karaganda"
+  },
+  {
+    "text": "Актау",
+    "href": "https://www.aptekasosklada.kz/pharmacies/aktau"
+  },
+  {
+    "text": "Костанай",
+    "href": "https://www.aptekasosklada.kz/pharmacies/kostanay"
+  },
+  {
+    "text": "Талдыкорган",
+    "href": "https://www.aptekasosklada.kz/pharmacies/taldykorgan"
+  },
+  {
+    "text": "Актобе",
+    "href": "https://www.aptekasosklada.kz/pharmacies/aktobe"
+  },
+  {
+    "text": "Уральск",
+    "href": "https://www.aptekasosklada.kz/pharmacies/oral"
+  },
+  {
+    "text": "Усть-Каменогорск",
+    "href": "https://www.aptekasosklada.kz/pharmacies/oskemen"
+  },
+  {
+    "text": "Рудный",
+    "href": "https://www.aptekasosklada.kz/pharmacies/rudny"
+  },
+  {
+    "text": "Семей",
+    "href": "https://www.aptekasosklada.kz/pharmacies/semey"
+  },
+  {
+    "text": "Кызылорда",
+    "href": "https://www.aptekasosklada.kz/pharmacies/kyzylorda"
+  },
+  {
+    "text": "Петропавловск",
+    "href": "https://www.aptekasosklada.kz/pharmacies/petropavl"
+  },
+  {
+    "text": "Конаев",
+    "href": "https://www.aptekasosklada.kz/pharmacies/konaev"
+  },
+  {
+    "text": "Тараз",
+    "href": "https://www.aptekasosklada.kz/pharmacies/taraz"
+  },
+  {
+    "text": "Экибастуз",
+    "href": "https://www.aptekasosklada.kz/pharmacies/ekibastuz"
+  },
+  {
+    "text": "Кокшетау",
+    "href": "https://www.aptekasosklada.kz/pharmacies/kokshetau"
+  },
+  {
+    "text": "Есик",
+    "href": "https://www.aptekasosklada.kz/pharmacies/esik"
+  },
+  {
+    "text": "Талгар",
+    "href": "https://www.aptekasosklada.kz/pharmacies/talgar"
+  },
+  {
+    "text": "Жаркент",
+    "href": "https://www.aptekasosklada.kz/pharmacies/zharkent"
+  },
+  {
+    "text": "Политика конфиденциальности",
+    "href": "https://www.aptekasosklada.kz/legal/privacy"
+  },
+  {
+    "text": "Публичная оферта",
+    "href": "https://www.aptekasosklada.kz/legal/offer"
+  },
+  {
+    "text": "Главная",
+    "href": "https://www.aptekasosklada.kz/"
+  },
+  {
+    "text": "Каталог",
+    "href": "https://www.aptekasosklada.kz/catalog"
+  },
+  {
+    "text": "Аптеки",
+    "href": "https://www.aptekasosklada.kz/pharmacies"
+  },
+  {
+    "text": "Корзина",
+    "href": "https://www.aptekasosklada.kz/cart"
+  },
+  {
+    "text": "Профиль",
+    "href": "https://www.aptekasosklada.kz/account"
+  },
+  {
+    "text": "",
+    "href": "https://www.aptekasosklada.kz/catalog"
+  }
+]
